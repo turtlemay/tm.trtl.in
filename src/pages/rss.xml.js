@@ -42,6 +42,14 @@ async function getItems() {
 				allowedTags: sanitizeHtml.defaults.allowedTags,
 			}),
 		})),
+		...(await getCollection('mediaNotes')).map(v => ({
+			title: v.data.title,
+			pubDate: v.data.pubDate,
+			link: `/media-notes/${v.id}`,
+			content: sanitizeHtml(parser.render(v.body ?? ''), {
+				allowedTags: sanitizeHtml.defaults.allowedTags,
+			}),
+		})),
 		...await pagesGlobToRssItems(
 			import.meta.glob([
 				'./*.{md,mdx}',

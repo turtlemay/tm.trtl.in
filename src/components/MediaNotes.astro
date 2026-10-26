@@ -1,0 +1,13 @@
+---
+import { getCollection } from 'astro:content';
+
+const posts = await getCollection('mediaNotes');
+---
+
+{posts.map(v => {
+	const href = `/media-notes/${v.id}`;
+	const text = v.id;
+	return (
+		<li><a href={href}>{text}</a></li>
+	);
+})}

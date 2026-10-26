@@ -9,6 +9,13 @@ export const collections = {
 			pubDate: z.date(),
 		}),
 	}),
+	mediaNotes: defineCollection({
+		loader: glob({ pattern: "**/*.mdx", base: "./media-notes" }),
+		schema: z.object({
+			title: z.string(),
+			pubDate: z.date(),
+		}),
+	}),
 	pages: defineCollection({
 		loader: glob({ pattern: "**/*.mdx", base: "./pages" }),
 		schema: z.object({
