@@ -1,0 +1,46 @@
+---
+layout: ../layouts/PageLayout.astro
+---
+import FilesList from '../components/FilesList.astro'
+
+2026-12-23T09:19:19-05:00
+
+While picking up Irish whistling, I quickly found the need for drafting my own whistle tabs without using special software. Here is my straightforward system which allows you to easily transcribe from your terminal or text editor.
+
+## How to read Turtlemay's tabs
+
+One symbol per sound hole (`-`):\
+`------`
+
+Covered holes in the first register (`o`):\
+`ooo---`
+
+Covered holes in the second register (`O`):\
+`OOO---`
+
+Covered holes in the third register (`0`):\
+`000---`
+
+Half-holing accidentals (`c`):\
+`ooc--- OOC---`
+
+Low 7th (half-hole on bore):\
+`ooooooc`
+
+Separate phrases with a bar (`|`):\
+`ooo--- ooo--- | OOO--- OOO---`
+
+Repeat the last phrase (`%`):\
+`ooo--- ooo--- | %`
+
+Slide note up or down (`/`)(`\`):\
+`/ooo--- ooo---\`
+
+Cuts and taps (`'`)(`^`):\
+`'ooo--- ^ooo---`
+
+`▒▒▒ TIN WHISTLE TABS ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒`
+
+<FilesList files={import.meta.glob('/public/whistle-tabs/**/*')} />
+
+`▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒`

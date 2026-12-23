@@ -59,6 +59,7 @@ async function getItems() {
 				'!./microblog.*',
 				'!./contact.*',
 				'!./misc.*',
+				'!./irish-whistle*',
 			]),
 		),
 	];
