@@ -288,3 +288,6 @@ Broke a throttle cable today and walked five miles home... I just remembered my 
 
 2026-10-28T20:32:59-04:00
 I was wondering why my brakes felt slippery after cleaning them... turns out I mixed up my brake cleaner with carb cleaner. Not the worst thing I could have reached for, considering I keep WD-40 and chain lube in the same bucket.
+
+2027-01-01T09:15:41-05:00
+Very concerned about the new foreign vehicle ban in the US starting this year. The Connected Vehicle Service Act seems to have been primarily aimed at internet-connected Chinese electric cars but also has the wide-ranging effect of banning the majority of entry-level motorcyles in the US. While, optimistically, manufacturers and sellers can apply for special authorization, the long-term outcome of such a sweeping prohibition is not clear.
